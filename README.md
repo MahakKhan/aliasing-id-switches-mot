@@ -18,13 +18,14 @@ Object detectors downsample images without a low-pass filter, so their output ca
 | Same comparison, planned repeat | DanceTrack, 25 videos | 8.0% fewer (95% interval 3.6 to 12.9%, p = 0.001) |
 | Are shift-sensitive people more likely to switch? | DanceTrack | 1.24 times the odds per standard deviation (95% interval 1.16 to 1.35). On MOT17 it adds almost nothing |
 | Does an anti-aliased detector (BlurPool) help? | DanceTrack | 11.2% fewer ID switches (95% interval 5.6 to 17.1%). **Pilot: one training run per model** |
+| Does the same detector help on street videos? | MOT17 | Not confirmed: +3.3% ID switches (95% interval −9.3 to +18.0%, p = 0.70). **Pilot**, both detectors trained on DanceTrack only |
 
 ![DanceTrack results](charts/06_dancetrack.png)
 
 ## Folders
 
 - `paper/`: paper (PDF and Word), proposal, figures, and the numbers behind the charts
-- `notebooks/`: notebooks in the order of the work. Steps 6 and 9 were run on Kaggle and saved without outputs; `older_versions/` holds two that were not run
+- `notebooks/`: notebooks in the order of the work. Steps 6, 9 and 10 were run on Kaggle and saved without outputs; `older_versions/` holds two that were not run
 - `code/`: Python files used by the notebooks and the paper
 - `results/`: result tables, one folder per step
 - `charts/`: charts made by the notebooks
@@ -42,6 +43,7 @@ Object detectors downsample images without a low-pass filter, so their output ca
 7. **Shift link check** (DanceTrack): scripts in `code/07_shift_link_check`, no notebook
 8. **Speed test**: one detector pass against eight
 9. **BlurPool pilot** (DanceTrack): plain and anti-aliased YOLOX-S trained in the same way
+10. **BlurPool on MOT17**: the two detectors of step 9, without further training, on seven street videos
 
 ## Running it
 

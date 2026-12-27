@@ -1,0 +1,18 @@
+comparison,matching,trackers,mean change %,CI low,CI high,videos down,p,planned
+"BlurPool vs plain, single pass",reference matched,SORT and ByteTrack,3.290761857827037,-9.336233540130431,17.99094699159678,4/7,0.703125,MAIN
+"BlurPool vs plain, single pass",reference matched,OC-SORT,-0.5135690344902226,-23.369864309655096,19.946480700616274,3/7,1.0,
+"BlurPool vs plain, single pass",version matched,SORT and ByteTrack,3.6988072324171704,-8.476412036352798,18.190177966880807,4/7,0.671875,
+"BlurPool vs plain, single pass",version matched,OC-SORT,-0.5107526881720538,-23.436379928315425,19.85663082437274,3/7,0.96875,
+"BlurPool vs plain, average of 8",reference matched,SORT and ByteTrack,18.12834565664871,2.2798933350141932,33.50543300408393,1/7,0.109375,
+"BlurPool vs plain, average of 8",reference matched,OC-SORT,6.63939620902229,-13.639410612433029,27.254133778878835,3/7,0.53125,
+"BlurPool vs plain, average of 8",version matched,SORT and ByteTrack,19.281344868212162,0.8847033435147894,37.44328381753219,1/7,0.078125,
+"BlurPool vs plain, average of 8",version matched,OC-SORT,8.021131641232822,-14.250127495978997,28.278608136204916,2/7,0.546875,
+plain: average of 8 vs single,reference matched,SORT and ByteTrack,-22.897647843647228,-33.36584982072952,-15.597579124944835,7/7,0.015625,
+plain: average of 8 vs single,reference matched,OC-SORT,-22.52465284765542,-37.748729623666634,-8.329140672167469,6/7,0.046875,
+plain: average of 8 vs single,version matched,SORT and ByteTrack,-21.744912678644248,-34.39870989796338,-11.34608829881371,7/7,0.015625,
+plain: average of 8 vs single,version matched,OC-SORT,-23.76055488540411,-47.402254221954166,-3.655420687575404,5/7,0.09375,
+BlurPool: average of 8 vs single,reference matched,SORT and ByteTrack,-9.176598072092686,-18.08577975343975,0.8831135889952345,6/7,0.140625,
+BlurPool: average of 8 vs single,reference matched,OC-SORT,-15.446253516324282,-29.3661973498518,-2.558285738641221,6/7,0.078125,
+BlurPool: average of 8 vs single,version matched,SORT and ByteTrack,-11.713891009735972,-24.147249137046384,1.3973216324378783,5/7,0.171875,
+BlurPool: average of 8 vs single,version matched,OC-SORT,-16.393394148173336,-28.355781598829036,-5.5719009812183655,6/7,0.03125,
+"gain from averaging: BlurPool minus plain (points, above 0 = smaller gain)",reference matched,SORT and ByteTrack,13.721049771554538,5.979660499736481,21.900211560981905,0/7,0.015625,
