@@ -24,11 +24,12 @@ Object detectors downsample images without a low-pass filter, so their output ca
 ## Folders
 
 - `paper/`: paper (PDF and Word), proposal, figures, and the numbers behind the charts
-- `notebooks/`: notebooks in the order of the work, saved without outputs
+- `notebooks/`: notebooks in the order of the work. Steps 6 and 9 were run on Kaggle and saved without outputs; `older_versions/` holds two that were not run
 - `code/`: Python files used by the notebooks and the paper
-- `results/`: result tables and plans for steps 6 to 9
+- `results/`: result tables, one folder per step
 - `charts/`: charts made by the notebooks
-- `raw_data/06_dancetrack/`: saved DanceTrack detections for step 6
+- `raw_data/`: saved detections and regression data, needed only to repeat the analysis
+- `models/`: the two YOLOX-S detectors trained in step 9, `plain.pth` and `blur.pth` (BlurPool)
 
 ## Steps
 
@@ -47,8 +48,3 @@ Object detectors downsample images without a low-pass filter, so their output ca
 The notebooks need a GPU and were run on Google Colab and Kaggle (T4). Download [MOT17](https://motchallenge.net/data/MOT17/) and [DanceTrack](https://github.com/DanceTrack/DanceTrack) from their official sites. The videos and labels are not included.
 
 Some scripts in `code/` contain folder paths from the original computer. Change these before running them.
-
-## Not included
-
-- The two models trained in step 9
-- Notebook outputs
