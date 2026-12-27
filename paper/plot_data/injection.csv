@@ -1,0 +1,61 @@
+detector,tracker,kind,scale,idsw,lo,hi
+YOLOX-M,ByteTrack,"Gaussian, same size",0.0,339.0,339,339
+YOLOX-M,ByteTrack,"Gaussian, same size",0.5,342.3,340,344
+YOLOX-M,ByteTrack,"Gaussian, same size",1.0,367.3,354,376
+YOLOX-M,ByteTrack,"Gaussian, same size",2.0,525.7,514,538
+YOLOX-M,ByteTrack,"Gaussian, same size",4.0,1135.7,1086,1199
+YOLOX-M,ByteTrack,Measured errors,0.0,339.0,339,339
+YOLOX-M,ByteTrack,Measured errors,0.5,348.0,345,351
+YOLOX-M,ByteTrack,Measured errors,1.0,377.0,376,378
+YOLOX-M,ByteTrack,Measured errors,2.0,460.0,448,475
+YOLOX-M,ByteTrack,Measured errors,4.0,643.7,613,660
+YOLOX-M,ByteTrack,"Measured, with misses",0.0,339.0,339,339
+YOLOX-M,ByteTrack,"Measured, with misses",0.5,346.7,344,351
+YOLOX-M,ByteTrack,"Measured, with misses",1.0,379.3,370,394
+YOLOX-M,ByteTrack,"Measured, with misses",2.0,456.7,441,481
+YOLOX-M,ByteTrack,"Measured, with misses",4.0,727.3,713,736
+YOLOX-M,SORT,"Gaussian, same size",0.0,316.0,316,316
+YOLOX-M,SORT,"Gaussian, same size",0.5,318.0,310,327
+YOLOX-M,SORT,"Gaussian, same size",1.0,329.3,329,330
+YOLOX-M,SORT,"Gaussian, same size",2.0,421.7,415,434
+YOLOX-M,SORT,"Gaussian, same size",4.0,849.3,832,868
+YOLOX-M,SORT,Measured errors,0.0,316.0,316,316
+YOLOX-M,SORT,Measured errors,0.5,324.7,323,328
+YOLOX-M,SORT,Measured errors,1.0,340.7,329,347
+YOLOX-M,SORT,Measured errors,2.0,410.3,400,416
+YOLOX-M,SORT,Measured errors,4.0,640.0,606,674
+YOLOX-M,SORT,"Measured, with misses",0.0,316.0,316,316
+YOLOX-M,SORT,"Measured, with misses",0.5,323.3,315,332
+YOLOX-M,SORT,"Measured, with misses",1.0,343.3,343,344
+YOLOX-M,SORT,"Measured, with misses",2.0,420.0,411,432
+YOLOX-M,SORT,"Measured, with misses",4.0,650.3,635,658
+YOLOX-S,ByteTrack,"Gaussian, same size",0.0,339.0,339,339
+YOLOX-S,ByteTrack,"Gaussian, same size",0.5,342.3,338,345
+YOLOX-S,ByteTrack,"Gaussian, same size",1.0,383.7,374,394
+YOLOX-S,ByteTrack,"Gaussian, same size",2.0,643.7,614,694
+YOLOX-S,ByteTrack,"Gaussian, same size",4.0,1448.0,1435,1456
+YOLOX-S,ByteTrack,Measured errors,0.0,339.0,339,339
+YOLOX-S,ByteTrack,Measured errors,0.5,347.7,330,361
+YOLOX-S,ByteTrack,Measured errors,1.0,385.0,380,394
+YOLOX-S,ByteTrack,Measured errors,2.0,509.0,488,530
+YOLOX-S,ByteTrack,Measured errors,4.0,862.3,824,887
+YOLOX-S,ByteTrack,"Measured, with misses",0.0,339.0,339,339
+YOLOX-S,ByteTrack,"Measured, with misses",0.5,352.7,344,358
+YOLOX-S,ByteTrack,"Measured, with misses",1.0,390.0,378,398
+YOLOX-S,ByteTrack,"Measured, with misses",2.0,535.3,520,544
+YOLOX-S,ByteTrack,"Measured, with misses",4.0,902.7,869,931
+YOLOX-S,SORT,"Gaussian, same size",0.0,316.0,316,316
+YOLOX-S,SORT,"Gaussian, same size",0.5,319.7,308,328
+YOLOX-S,SORT,"Gaussian, same size",1.0,345.0,338,354
+YOLOX-S,SORT,"Gaussian, same size",2.0,487.7,465,507
+YOLOX-S,SORT,"Gaussian, same size",4.0,1300.0,1287,1314
+YOLOX-S,SORT,Measured errors,0.0,316.0,316,316
+YOLOX-S,SORT,Measured errors,0.5,329.3,322,337
+YOLOX-S,SORT,Measured errors,1.0,348.7,344,352
+YOLOX-S,SORT,Measured errors,2.0,467.7,457,479
+YOLOX-S,SORT,Measured errors,4.0,855.7,840,873
+YOLOX-S,SORT,"Measured, with misses",0.0,316.0,316,316
+YOLOX-S,SORT,"Measured, with misses",0.5,331.0,324,339
+YOLOX-S,SORT,"Measured, with misses",1.0,357.0,339,372
+YOLOX-S,SORT,"Measured, with misses",2.0,484.0,480,488
+YOLOX-S,SORT,"Measured, with misses",4.0,840.3,830,854

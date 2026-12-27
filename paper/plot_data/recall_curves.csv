@@ -1,0 +1,177 @@
+pair,version,threshold,recall,idsw
+"YOLOX-M, ByteTrack",Average of 8,0.4,62.1094,559.0
+"YOLOX-M, ByteTrack",Average of 8,0.44,61.2688,524.0
+"YOLOX-M, ByteTrack",Average of 8,0.48,59.9767,489.0
+"YOLOX-M, ByteTrack",Average of 8,0.52,58.9677,444.0
+"YOLOX-M, ByteTrack",Average of 8,0.56,57.5376,414.0
+"YOLOX-M, ByteTrack",Average of 8,0.6,55.8706,368.0
+"YOLOX-M, ByteTrack",Average of 8,0.64,53.5571,328.0
+"YOLOX-M, ByteTrack",Average of 8,0.68,50.6024,264.0
+"YOLOX-M, ByteTrack",Average of 8,0.72,46.5569,235.0
+"YOLOX-M, ByteTrack",Average of 8,0.76,40.7055,168.0
+"YOLOX-M, ByteTrack",Average of 8,0.8,28.1414,77.0
+"YOLOX-M, ByteTrack",Box only,0.4,62.755,627.0
+"YOLOX-M, ByteTrack",Box only,0.44,62.0916,561.0
+"YOLOX-M, ByteTrack",Box only,0.48,61.4647,553.0
+"YOLOX-M, ByteTrack",Box only,0.52,60.6552,473.0
+"YOLOX-M, ByteTrack",Box only,0.56,58.8146,441.0
+"YOLOX-M, ByteTrack",Box only,0.6,57.1431,393.0
+"YOLOX-M, ByteTrack",Box only,0.64,54.8162,343.0
+"YOLOX-M, ByteTrack",Box only,0.68,51.7912,283.0
+"YOLOX-M, ByteTrack",Box only,0.72,47.9977,235.0
+"YOLOX-M, ByteTrack",Box only,0.76,42.2576,169.0
+"YOLOX-M, ByteTrack",Box only,0.8,30.4363,85.0
+"YOLOX-M, ByteTrack",Score only,0.4,61.9215,581.0
+"YOLOX-M, ByteTrack",Score only,0.44,61.1085,539.0
+"YOLOX-M, ByteTrack",Score only,0.48,59.8529,490.0
+"YOLOX-M, ByteTrack",Score only,0.52,58.8146,447.0
+"YOLOX-M, ByteTrack",Score only,0.56,57.339,420.0
+"YOLOX-M, ByteTrack",Score only,0.6,55.8688,377.0
+"YOLOX-M, ByteTrack",Score only,0.64,53.5108,343.0
+"YOLOX-M, ByteTrack",Score only,0.68,50.5837,270.0
+"YOLOX-M, ByteTrack",Score only,0.72,46.2301,238.0
+"YOLOX-M, ByteTrack",Score only,0.76,40.2789,176.0
+"YOLOX-M, ByteTrack",Score only,0.8,28.0381,82.0
+"YOLOX-M, ByteTrack",Single,0.4,62.6793,643.0
+"YOLOX-M, ByteTrack",Single,0.44,61.8378,606.0
+"YOLOX-M, ByteTrack",Single,0.48,61.2501,561.0
+"YOLOX-M, ByteTrack",Single,0.52,60.226,499.0
+"YOLOX-M, ByteTrack",Single,0.56,58.3675,459.0
+"YOLOX-M, ByteTrack",Single,0.6,56.7344,403.0
+"YOLOX-M, ByteTrack",Single,0.64,54.3389,353.0
+"YOLOX-M, ByteTrack",Single,0.68,51.5668,297.0
+"YOLOX-M, ByteTrack",Single,0.72,47.7787,242.0
+"YOLOX-M, ByteTrack",Single,0.76,41.8658,174.0
+"YOLOX-M, ByteTrack",Single,0.8,29.7693,99.0
+"YOLOX-M, SORT",Average of 8,0.4,56.9392,621.0
+"YOLOX-M, SORT",Average of 8,0.44,55.5883,590.0
+"YOLOX-M, SORT",Average of 8,0.48,54.2615,538.0
+"YOLOX-M, SORT",Average of 8,0.52,52.7966,488.0
+"YOLOX-M, SORT",Average of 8,0.56,51.1243,483.0
+"YOLOX-M, SORT",Average of 8,0.6,49.4172,432.0
+"YOLOX-M, SORT",Average of 8,0.64,47.6531,401.0
+"YOLOX-M, SORT",Average of 8,0.68,45.6913,366.0
+"YOLOX-M, SORT",Average of 8,0.72,43.2968,309.0
+"YOLOX-M, SORT",Average of 8,0.76,40.4267,263.0
+"YOLOX-M, SORT",Average of 8,0.8,36.3572,218.0
+"YOLOX-M, SORT",Box only,0.4,57.2918,742.0
+"YOLOX-M, SORT",Box only,0.44,56.1645,661.0
+"YOLOX-M, SORT",Box only,0.48,54.769,598.0
+"YOLOX-M, SORT",Box only,0.52,53.403,570.0
+"YOLOX-M, SORT",Box only,0.56,51.7948,558.0
+"YOLOX-M, SORT",Box only,0.6,50.0191,469.0
+"YOLOX-M, SORT",Box only,0.64,48.0921,447.0
+"YOLOX-M, SORT",Box only,0.68,46.0876,379.0
+"YOLOX-M, SORT",Box only,0.72,43.5577,318.0
+"YOLOX-M, SORT",Box only,0.76,40.5817,281.0
+"YOLOX-M, SORT",Box only,0.8,36.2904,220.0
+"YOLOX-M, SORT",Score only,0.4,56.8038,624.0
+"YOLOX-M, SORT",Score only,0.44,55.5162,572.0
+"YOLOX-M, SORT",Score only,0.48,54.2098,547.0
+"YOLOX-M, SORT",Score only,0.52,52.7316,496.0
+"YOLOX-M, SORT",Score only,0.56,51.0958,464.0
+"YOLOX-M, SORT",Score only,0.6,49.3691,433.0
+"YOLOX-M, SORT",Score only,0.64,47.6193,386.0
+"YOLOX-M, SORT",Score only,0.68,45.678,357.0
+"YOLOX-M, SORT",Score only,0.72,43.2834,311.0
+"YOLOX-M, SORT",Score only,0.76,40.3973,284.0
+"YOLOX-M, SORT",Score only,0.8,36.3536,218.0
+"YOLOX-M, SORT",Single,0.4,57.1529,716.0
+"YOLOX-M, SORT",Single,0.44,56.1449,652.0
+"YOLOX-M, SORT",Single,0.48,54.745,600.0
+"YOLOX-M, SORT",Single,0.52,53.3184,582.0
+"YOLOX-M, SORT",Single,0.56,51.7538,552.0
+"YOLOX-M, SORT",Single,0.6,49.9728,477.0
+"YOLOX-M, SORT",Single,0.64,48.0788,447.0
+"YOLOX-M, SORT",Single,0.68,46.0564,385.0
+"YOLOX-M, SORT",Single,0.72,43.5826,318.0
+"YOLOX-M, SORT",Single,0.76,40.5656,287.0
+"YOLOX-M, SORT",Single,0.8,36.2824,225.0
+"YOLOX-S, ByteTrack",Average of 8,0.4,61.161,567.0
+"YOLOX-S, ByteTrack",Average of 8,0.44,60.3667,521.0
+"YOLOX-S, ByteTrack",Average of 8,0.48,59.0506,462.0
+"YOLOX-S, ByteTrack",Average of 8,0.52,57.8306,423.0
+"YOLOX-S, ByteTrack",Average of 8,0.56,56.7673,389.0
+"YOLOX-S, ByteTrack",Average of 8,0.6,54.9302,333.0
+"YOLOX-S, ByteTrack",Average of 8,0.64,52.6265,304.0
+"YOLOX-S, ByteTrack",Average of 8,0.68,50.1207,261.0
+"YOLOX-S, ByteTrack",Average of 8,0.72,45.4242,208.0
+"YOLOX-S, ByteTrack",Average of 8,0.76,37.44,126.0
+"YOLOX-S, ByteTrack",Average of 8,0.8,21.8608,44.0
+"YOLOX-S, ByteTrack",Box only,0.4,62.0079,776.0
+"YOLOX-S, ByteTrack",Box only,0.44,61.3801,717.0
+"YOLOX-S, ByteTrack",Box only,0.48,60.5012,626.0
+"YOLOX-S, ByteTrack",Box only,0.52,59.2732,579.0
+"YOLOX-S, ByteTrack",Box only,0.56,57.6667,484.0
+"YOLOX-S, ByteTrack",Box only,0.6,55.8848,409.0
+"YOLOX-S, ByteTrack",Box only,0.64,53.875,326.0
+"YOLOX-S, ByteTrack",Box only,0.68,51.1893,302.0
+"YOLOX-S, ByteTrack",Box only,0.72,46.8534,213.0
+"YOLOX-S, ByteTrack",Box only,0.76,39.4677,149.0
+"YOLOX-S, ByteTrack",Box only,0.8,24.6908,61.0
+"YOLOX-S, ByteTrack",Score only,0.4,60.9429,580.0
+"YOLOX-S, ByteTrack",Score only,0.44,60.039,535.0
+"YOLOX-S, ByteTrack",Score only,0.48,58.7629,463.0
+"YOLOX-S, ByteTrack",Score only,0.52,57.6062,436.0
+"YOLOX-S, ByteTrack",Score only,0.56,56.4574,375.0
+"YOLOX-S, ByteTrack",Score only,0.6,54.5251,340.0
+"YOLOX-S, ByteTrack",Score only,0.64,52.6345,307.0
+"YOLOX-S, ByteTrack",Score only,0.68,49.9194,263.0
+"YOLOX-S, ByteTrack",Score only,0.72,44.7501,211.0
+"YOLOX-S, ByteTrack",Score only,0.76,36.8736,120.0
+"YOLOX-S, ByteTrack",Score only,0.8,21.8839,46.0
+"YOLOX-S, ByteTrack",Single,0.4,61.8369,803.0
+"YOLOX-S, ByteTrack",Single,0.44,61.1227,728.0
+"YOLOX-S, ByteTrack",Single,0.48,60.2376,649.0
+"YOLOX-S, ByteTrack",Single,0.52,58.9615,562.0
+"YOLOX-S, ByteTrack",Single,0.56,57.5563,489.0
+"YOLOX-S, ByteTrack",Single,0.6,55.835,424.0
+"YOLOX-S, ByteTrack",Single,0.64,53.7761,334.0
+"YOLOX-S, ByteTrack",Single,0.68,51.3531,297.0
+"YOLOX-S, ByteTrack",Single,0.72,46.6949,212.0
+"YOLOX-S, ByteTrack",Single,0.76,38.806,138.0
+"YOLOX-S, ByteTrack",Single,0.8,24.5812,67.0
+"YOLOX-S, SORT",Average of 8,0.4,55.6489,643.0
+"YOLOX-S, SORT",Average of 8,0.44,54.3728,574.0
+"YOLOX-S, SORT",Average of 8,0.48,52.9916,527.0
+"YOLOX-S, SORT",Average of 8,0.52,51.5134,469.0
+"YOLOX-S, SORT",Average of 8,0.56,50.1661,452.0
+"YOLOX-S, SORT",Average of 8,0.6,48.5187,381.0
+"YOLOX-S, SORT",Average of 8,0.64,46.5809,382.0
+"YOLOX-S, SORT",Average of 8,0.68,44.4455,345.0
+"YOLOX-S, SORT",Average of 8,0.72,41.8684,295.0
+"YOLOX-S, SORT",Average of 8,0.76,38.5015,240.0
+"YOLOX-S, SORT",Average of 8,0.8,33.7115,208.0
+"YOLOX-S, SORT",Box only,0.4,56.2936,884.0
+"YOLOX-S, SORT",Box only,0.44,55.3425,783.0
+"YOLOX-S, SORT",Box only,0.48,54.176,715.0
+"YOLOX-S, SORT",Box only,0.52,52.8518,671.0
+"YOLOX-S, SORT",Box only,0.56,51.3682,573.0
+"YOLOX-S, SORT",Box only,0.6,49.7404,481.0
+"YOLOX-S, SORT",Box only,0.64,47.719,440.0
+"YOLOX-S, SORT",Box only,0.68,45.2986,377.0
+"YOLOX-S, SORT",Box only,0.72,42.4571,315.0
+"YOLOX-S, SORT",Box only,0.76,38.8648,267.0
+"YOLOX-S, SORT",Box only,0.8,33.6981,213.0
+"YOLOX-S, SORT",Score only,0.4,55.656,699.0
+"YOLOX-S, SORT",Score only,0.44,54.3532,630.0
+"YOLOX-S, SORT",Score only,0.48,52.8954,551.0
+"YOLOX-S, SORT",Score only,0.52,51.46,484.0
+"YOLOX-S, SORT",Score only,0.56,50.1037,450.0
+"YOLOX-S, SORT",Score only,0.6,48.4528,402.0
+"YOLOX-S, SORT",Score only,0.64,46.5551,379.0
+"YOLOX-S, SORT",Score only,0.68,44.4313,346.0
+"YOLOX-S, SORT",Score only,0.72,41.864,294.0
+"YOLOX-S, SORT",Score only,0.76,38.5202,249.0
+"YOLOX-S, SORT",Score only,0.8,33.732,208.0
+"YOLOX-S, SORT",Single,0.4,56.3132,915.0
+"YOLOX-S, SORT",Single,0.44,55.3728,810.0
+"YOLOX-S, SORT",Single,0.48,54.1368,756.0
+"YOLOX-S, SORT",Single,0.52,52.8518,669.0
+"YOLOX-S, SORT",Single,0.56,51.3852,587.0
+"YOLOX-S, SORT",Single,0.6,49.7502,492.0
+"YOLOX-S, SORT",Single,0.64,47.743,430.0
+"YOLOX-S, SORT",Single,0.68,45.2879,390.0
+"YOLOX-S, SORT",Single,0.72,42.4464,325.0
+"YOLOX-S, SORT",Single,0.76,38.8862,263.0
+"YOLOX-S, SORT",Single,0.8,33.7053,217.0

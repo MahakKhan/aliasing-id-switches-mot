@@ -1,0 +1,157 @@
+tracker,version,threshold,recall,idsw
+SORT,"Plain, single",0.36,84.05,2446
+SORT,"Plain, single",0.4,83.71,2337
+SORT,"Plain, single",0.44,83.29,2140
+SORT,"Plain, single",0.48,82.83,2007
+SORT,"Plain, single",0.52,82.32,1860
+SORT,"Plain, single",0.56,81.69,1692
+SORT,"Plain, single",0.6,80.85,1569
+SORT,"Plain, single",0.64,79.7,1414
+SORT,"Plain, single",0.68,77.97,1284
+SORT,"Plain, single",0.72,75.1,1141
+SORT,"Plain, single",0.76,70.61,1004
+SORT,"Plain, single",0.8,63.66,811
+SORT,"Plain, single",0.84,53.87,711
+ByteTrack,"Plain, single",0.36,89.3,2037
+ByteTrack,"Plain, single",0.4,89.05,1910
+ByteTrack,"Plain, single",0.44,88.81,1873
+ByteTrack,"Plain, single",0.48,88.43,1741
+ByteTrack,"Plain, single",0.52,88.09,1600
+ByteTrack,"Plain, single",0.56,87.63,1488
+ByteTrack,"Plain, single",0.6,87.0,1352
+ByteTrack,"Plain, single",0.64,86.22,1250
+ByteTrack,"Plain, single",0.68,85.11,1142
+ByteTrack,"Plain, single",0.72,83.02,1032
+ByteTrack,"Plain, single",0.76,79.84,912
+ByteTrack,"Plain, single",0.8,72.98,756
+ByteTrack,"Plain, single",0.84,58.04,492
+OC-SORT,"Plain, single",0.36,84.34,2456
+OC-SORT,"Plain, single",0.4,83.93,2293
+OC-SORT,"Plain, single",0.44,83.49,2134
+OC-SORT,"Plain, single",0.48,83.02,2021
+OC-SORT,"Plain, single",0.52,82.6,1824
+OC-SORT,"Plain, single",0.56,81.85,1731
+OC-SORT,"Plain, single",0.6,81.02,1581
+OC-SORT,"Plain, single",0.64,79.87,1392
+OC-SORT,"Plain, single",0.68,78.1,1247
+OC-SORT,"Plain, single",0.72,75.23,1103
+OC-SORT,"Plain, single",0.76,70.69,933
+OC-SORT,"Plain, single",0.8,63.72,753
+OC-SORT,"Plain, single",0.84,53.94,660
+SORT,"Plain, average of 8",0.36,84.39,1771
+SORT,"Plain, average of 8",0.4,83.74,1646
+SORT,"Plain, average of 8",0.44,83.07,1489
+SORT,"Plain, average of 8",0.48,82.16,1410
+SORT,"Plain, average of 8",0.52,81.09,1298
+SORT,"Plain, average of 8",0.56,79.72,1205
+SORT,"Plain, average of 8",0.6,78.17,1125
+SORT,"Plain, average of 8",0.64,76.58,1057
+SORT,"Plain, average of 8",0.68,74.5,978
+SORT,"Plain, average of 8",0.72,71.78,899
+SORT,"Plain, average of 8",0.76,68.06,819
+SORT,"Plain, average of 8",0.8,62.21,724
+SORT,"Plain, average of 8",0.84,53.35,682
+ByteTrack,"Plain, average of 8",0.36,89.06,1509
+ByteTrack,"Plain, average of 8",0.4,88.69,1388
+ByteTrack,"Plain, average of 8",0.44,88.27,1319
+ByteTrack,"Plain, average of 8",0.48,87.9,1254
+ByteTrack,"Plain, average of 8",0.52,87.55,1207
+ByteTrack,"Plain, average of 8",0.56,86.95,1115
+ByteTrack,"Plain, average of 8",0.6,86.35,1100
+ByteTrack,"Plain, average of 8",0.64,85.53,1043
+ByteTrack,"Plain, average of 8",0.68,84.52,963
+ByteTrack,"Plain, average of 8",0.72,82.53,935
+ByteTrack,"Plain, average of 8",0.76,78.77,853
+ByteTrack,"Plain, average of 8",0.8,72.46,719
+ByteTrack,"Plain, average of 8",0.84,55.91,469
+OC-SORT,"Plain, average of 8",0.36,84.63,1744
+OC-SORT,"Plain, average of 8",0.4,84.03,1619
+OC-SORT,"Plain, average of 8",0.44,83.28,1485
+OC-SORT,"Plain, average of 8",0.48,82.36,1403
+OC-SORT,"Plain, average of 8",0.52,81.26,1280
+OC-SORT,"Plain, average of 8",0.56,79.89,1193
+OC-SORT,"Plain, average of 8",0.6,78.3,1105
+OC-SORT,"Plain, average of 8",0.64,76.68,1037
+OC-SORT,"Plain, average of 8",0.68,74.59,943
+OC-SORT,"Plain, average of 8",0.72,71.92,835
+OC-SORT,"Plain, average of 8",0.76,68.18,772
+OC-SORT,"Plain, average of 8",0.8,62.29,682
+OC-SORT,"Plain, average of 8",0.84,53.44,614
+SORT,"BlurPool, single",0.36,84.65,2341
+SORT,"BlurPool, single",0.4,84.35,2259
+SORT,"BlurPool, single",0.44,84.0,2089
+SORT,"BlurPool, single",0.48,83.66,1903
+SORT,"BlurPool, single",0.52,83.21,1790
+SORT,"BlurPool, single",0.56,82.62,1691
+SORT,"BlurPool, single",0.6,81.73,1503
+SORT,"BlurPool, single",0.64,80.58,1359
+SORT,"BlurPool, single",0.68,79.0,1252
+SORT,"BlurPool, single",0.72,76.57,1103
+SORT,"BlurPool, single",0.76,72.19,971
+SORT,"BlurPool, single",0.8,65.59,844
+SORT,"BlurPool, single",0.84,55.79,710
+ByteTrack,"BlurPool, single",0.36,89.59,1984
+ByteTrack,"BlurPool, single",0.4,89.46,1877
+ByteTrack,"BlurPool, single",0.44,89.18,1815
+ByteTrack,"BlurPool, single",0.48,88.95,1701
+ByteTrack,"BlurPool, single",0.52,88.69,1580
+ByteTrack,"BlurPool, single",0.56,88.22,1440
+ByteTrack,"BlurPool, single",0.6,87.66,1335
+ByteTrack,"BlurPool, single",0.64,87.0,1243
+ByteTrack,"BlurPool, single",0.68,85.72,1143
+ByteTrack,"BlurPool, single",0.72,84.11,983
+ByteTrack,"BlurPool, single",0.76,80.97,921
+ByteTrack,"BlurPool, single",0.8,74.52,764
+ByteTrack,"BlurPool, single",0.84,60.2,485
+OC-SORT,"BlurPool, single",0.36,84.89,2360
+OC-SORT,"BlurPool, single",0.4,84.68,2159
+OC-SORT,"BlurPool, single",0.44,84.19,2071
+OC-SORT,"BlurPool, single",0.48,83.87,1915
+OC-SORT,"BlurPool, single",0.52,83.38,1766
+OC-SORT,"BlurPool, single",0.56,82.77,1622
+OC-SORT,"BlurPool, single",0.6,81.87,1497
+OC-SORT,"BlurPool, single",0.64,80.74,1341
+OC-SORT,"BlurPool, single",0.68,79.21,1223
+OC-SORT,"BlurPool, single",0.72,76.63,1063
+OC-SORT,"BlurPool, single",0.76,72.29,926
+OC-SORT,"BlurPool, single",0.8,65.7,782
+OC-SORT,"BlurPool, single",0.84,55.85,634
+SORT,"BlurPool, average of 8",0.36,84.92,1788
+SORT,"BlurPool, average of 8",0.4,84.52,1619
+SORT,"BlurPool, average of 8",0.44,83.97,1547
+SORT,"BlurPool, average of 8",0.48,83.22,1400
+SORT,"BlurPool, average of 8",0.52,82.38,1272
+SORT,"BlurPool, average of 8",0.56,81.26,1193
+SORT,"BlurPool, average of 8",0.6,79.94,1147
+SORT,"BlurPool, average of 8",0.64,78.53,1118
+SORT,"BlurPool, average of 8",0.68,76.73,999
+SORT,"BlurPool, average of 8",0.72,74.11,918
+SORT,"BlurPool, average of 8",0.76,70.45,849
+SORT,"BlurPool, average of 8",0.8,64.58,809
+SORT,"BlurPool, average of 8",0.84,55.38,677
+ByteTrack,"BlurPool, average of 8",0.36,89.23,1541
+ByteTrack,"BlurPool, average of 8",0.4,88.97,1444
+ByteTrack,"BlurPool, average of 8",0.44,88.68,1360
+ByteTrack,"BlurPool, average of 8",0.48,88.45,1328
+ByteTrack,"BlurPool, average of 8",0.52,88.1,1207
+ByteTrack,"BlurPool, average of 8",0.56,87.57,1191
+ByteTrack,"BlurPool, average of 8",0.6,87.23,1139
+ByteTrack,"BlurPool, average of 8",0.64,86.48,1049
+ByteTrack,"BlurPool, average of 8",0.68,85.46,990
+ByteTrack,"BlurPool, average of 8",0.72,83.65,902
+ByteTrack,"BlurPool, average of 8",0.76,80.3,849
+ByteTrack,"BlurPool, average of 8",0.8,74.52,733
+ByteTrack,"BlurPool, average of 8",0.84,58.23,474
+OC-SORT,"BlurPool, average of 8",0.36,85.17,1747
+OC-SORT,"BlurPool, average of 8",0.4,84.67,1557
+OC-SORT,"BlurPool, average of 8",0.44,84.17,1525
+OC-SORT,"BlurPool, average of 8",0.48,83.42,1405
+OC-SORT,"BlurPool, average of 8",0.52,82.44,1293
+OC-SORT,"BlurPool, average of 8",0.56,81.41,1195
+OC-SORT,"BlurPool, average of 8",0.6,80.05,1137
+OC-SORT,"BlurPool, average of 8",0.64,78.65,1032
+OC-SORT,"BlurPool, average of 8",0.68,76.8,940
+OC-SORT,"BlurPool, average of 8",0.72,74.24,902
+OC-SORT,"BlurPool, average of 8",0.76,70.57,787
+OC-SORT,"BlurPool, average of 8",0.8,64.71,722
+OC-SORT,"BlurPool, average of 8",0.84,55.46,628
