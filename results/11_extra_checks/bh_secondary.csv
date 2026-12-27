@@ -1,0 +1,188 @@
+family,source,comparison,p,q BH
+averages,step 3,same threshold | average 8,0.015625,0.029647435897435896
+averages,step 3,same threshold | score only,0.015625,0.029647435897435896
+averages,step 3,same threshold | box only,0.25,0.33035714285714285
+averages,step 3,same threshold | random shift,0.546875,0.6527217741935484
+averages,step 3,single raised | score only,0.015625,0.029647435897435896
+averages,step 3,single raised | box only,0.125,0.18137254901960784
+averages,step 3,single raised | random shift,0.859375,0.9216485507246377
+averages,step 3,version lowered | average 8,0.015625,0.029647435897435896
+averages,step 3,version lowered | score only,0.015625,0.029647435897435896
+averages,step 3,version lowered | box only,0.15625,0.21816037735849056
+averages,step 3,version lowered | random shift,0.390625,0.4817708333333333
+averages,step 4,shift | light | version matched,0.109375,0.16517857142857142
+averages,step 4,shift | noise | reference matched,0.015625,0.029647435897435896
+averages,step 4,shift | noise | version matched,0.078125,0.12300531914893617
+averages,step 4,light | single | reference matched,0.046875,0.08258928571428571
+averages,step 4,light | single | version matched,0.078125,0.12300531914893617
+averages,step 4,noise | single | reference matched,0.671875,0.7533143939393939
+averages,step 4,noise | single | version matched,0.34375,0.4385775862068966
+averages,step 6,shift | light | reference matched | OC-SORT and BoT-SORT,0.0017799964400071,0.0094085526114661
+averages,step 6,shift | light | reference matched | all four trackers,0.0006039987920024,0.004966212289797511
+averages,step 6,shift | light | version matched | SORT and ByteTrack (as on MOT17),0.0015939968120063,0.0090735203144974
+averages,step 6,shift | light | version matched | OC-SORT and BoT-SORT,0.0024619950760098,0.012145842374981678
+averages,step 6,shift | light | version matched | all four trackers,0.0009099981800036,0.0061218059382060356
+averages,step 6,shift | single | reference matched | SORT and ByteTrack (as on MOT17),1.999996000008e-06,2.95999408001184e-05
+averages,step 6,shift | single | reference matched | OC-SORT and BoT-SORT,3.999992000016e-06,4.9333234666864e-05
+averages,step 6,shift | single | reference matched | all four trackers,1.999996000008e-06,2.95999408001184e-05
+averages,step 6,shift | single | version matched | SORT and ByteTrack (as on MOT17),1.999996000008e-06,2.95999408001184e-05
+averages,step 6,shift | single | version matched | OC-SORT and BoT-SORT,1.999996000008e-06,2.95999408001184e-05
+averages,step 6,shift | single | version matched | all four trackers,1.999996000008e-06,2.95999408001184e-05
+averages,step 6,light | single | reference matched | SORT and ByteTrack (as on MOT17),0.0008319983360033,0.0061218059382060356
+averages,step 6,light | single | reference matched | OC-SORT and BoT-SORT,0.0005559988880022,0.004966212289797511
+averages,step 6,light | single | reference matched | all four trackers,5.3999892000216e-05,0.0005708560011451405
+averages,step 6,light | single | version matched | SORT and ByteTrack (as on MOT17),0.0127039745920508,0.029647435897435896
+averages,step 6,light | single | version matched | OC-SORT and BoT-SORT,0.0014499971000058,0.0089416487833691
+averages,step 6,light | single | version matched | all four trackers,0.0032319935360129,0.014947970104059663
+averages,step 11,shift | single | reference matched | OC-SORT,0.015625,0.029647435897435896
+averages,step 11,shift | single | reference matched | BoT-SORT,0.09375,0.14453125
+averages,step 11,shift | single | reference matched | all four trackers,0.015625,0.029647435897435896
+averages,step 11,shift | single | version matched | OC-SORT and BoT-SORT,0.015625,0.029647435897435896
+averages,step 11,shift | single | version matched | OC-SORT,0.015625,0.029647435897435896
+averages,step 11,shift | single | version matched | BoT-SORT,0.015625,0.029647435897435896
+averages,step 11,shift | single | version matched | all four trackers,0.015625,0.029647435897435896
+averages,step 11,shift | light | reference matched | OC-SORT and BoT-SORT,0.328125,0.42598684210526316
+averages,step 11,shift | light | reference matched | OC-SORT,0.140625,0.20012019230769232
+averages,step 11,shift | light | reference matched | BoT-SORT,1.0,1.0
+averages,step 11,shift | light | reference matched | all four trackers,0.046875,0.08258928571428571
+averages,step 11,shift | light | version matched | OC-SORT and BoT-SORT,0.421875,0.5117827868852459
+averages,step 11,shift | light | version matched | OC-SORT,0.21875,0.2943181818181818
+averages,step 11,shift | light | version matched | BoT-SORT,0.9375,0.9635416666666666
+averages,step 11,shift | light | version matched | all four trackers,0.078125,0.12300531914893617
+averages,step 11,light | single | reference matched | OC-SORT and BoT-SORT,0.015625,0.029647435897435896
+averages,step 11,light | single | reference matched | OC-SORT,0.015625,0.029647435897435896
+averages,step 11,light | single | reference matched | BoT-SORT,0.125,0.18137254901960784
+averages,step 11,light | single | reference matched | all four trackers,0.015625,0.029647435897435896
+averages,step 11,light | single | version matched | OC-SORT and BoT-SORT,0.015625,0.029647435897435896
+averages,step 11,light | single | version matched | OC-SORT,0.015625,0.029647435897435896
+averages,step 11,light | single | version matched | BoT-SORT,0.03125,0.0578125
+averages,step 11,light | single | version matched | all four trackers,0.015625,0.029647435897435896
+averages,step 11,shift | noise | reference matched | OC-SORT and BoT-SORT,0.015625,0.029647435897435896
+averages,step 11,shift | noise | reference matched | OC-SORT,0.015625,0.029647435897435896
+averages,step 11,shift | noise | reference matched | BoT-SORT,0.203125,0.27835648148148145
+averages,step 11,shift | noise | reference matched | all four trackers,0.015625,0.029647435897435896
+averages,step 11,shift | noise | version matched | OC-SORT and BoT-SORT,0.078125,0.12300531914893617
+averages,step 11,shift | noise | version matched | OC-SORT,0.015625,0.029647435897435896
+averages,step 11,shift | noise | version matched | BoT-SORT,0.71875,0.7938432835820896
+averages,step 11,shift | noise | version matched | all four trackers,0.078125,0.12300531914893617
+averages,step 11,noise | single | reference matched | OC-SORT and BoT-SORT,0.96875,0.9820205479452054
+averages,step 11,noise | single | reference matched | OC-SORT,0.90625,0.9445422535211268
+averages,step 11,noise | single | reference matched | BoT-SORT,0.859375,0.9216485507246377
+averages,step 11,noise | single | reference matched | all four trackers,0.890625,0.9415178571428572
+averages,step 11,noise | single | version matched | OC-SORT and BoT-SORT,0.609375,0.7157738095238095
+averages,step 11,noise | single | version matched | OC-SORT,0.671875,0.7533143939393939
+averages,step 11,noise | single | version matched | BoT-SORT,0.671875,0.7533143939393939
+averages,step 11,noise | single | version matched | all four trackers,0.359375,0.4507415254237288
+BlurPool,step 9,"BlurPool vs plain, single pass | reference matched | OC-SORT",0.0050839898320203,0.01807640829162773
+BlurPool,step 9,"BlurPool vs plain, single pass | version matched | SORT and ByteTrack",0.0038419923160153,0.0153679692640612
+BlurPool,step 9,"BlurPool vs plain, single pass | version matched | OC-SORT",0.010751978496043,0.03333333333333333
+BlurPool,step 9,"BlurPool vs plain, average of 8 | reference matched | SORT and ByteTrack",0.1131857736284527,0.1574758589613255
+BlurPool,step 9,"BlurPool vs plain, average of 8 | reference matched | OC-SORT",0.13750772498455,0.18
+BlurPool,step 9,"BlurPool vs plain, average of 8 | version matched | SORT and ByteTrack",0.0901958196083607,0.14285714285714285
+BlurPool,step 9,"BlurPool vs plain, average of 8 | version matched | OC-SORT",0.0121019757960484,0.03333333333333333
+BlurPool,step 9,plain: average of 8 vs single | reference matched | SORT and ByteTrack,0.0004719990560018,0.0025173282986762665
+BlurPool,step 9,plain: average of 8 vs single | reference matched | OC-SORT,0.0138679722640554,0.03333333333333333
+BlurPool,step 9,plain: average of 8 vs single | version matched | SORT and ByteTrack,5.1999896000208e-05,0.000415999168001664
+BlurPool,step 9,plain: average of 8 vs single | version matched | OC-SORT,0.0001379997240005,0.0008831982336031999
+BlurPool,step 9,BlurPool: average of 8 vs single | reference matched | SORT and ByteTrack,2.1999956000088e-05,0.000234666197334272
+BlurPool,step 9,BlurPool: average of 8 vs single | reference matched | OC-SORT,0.0009359981280037,0.004278848585159771
+BlurPool,step 9,BlurPool: average of 8 vs single | version matched | SORT and ByteTrack,3.999992000016e-06,9.5999808000384e-05
+BlurPool,step 9,BlurPool: average of 8 vs single | version matched | OC-SORT,5.999988000024e-06,9.5999808000384e-05
+BlurPool,step 9,"gain from averaging: BlurPool minus plain (points, above 0 = smaller gain) | reference matched | SORT and ByteTrack",0.6017847964304072,0.6640383960611389
+BlurPool,step 10,"BlurPool vs plain, single pass | reference matched | OC-SORT",1.0,1.0
+BlurPool,step 10,"BlurPool vs plain, single pass | version matched | SORT and ByteTrack",0.671875,0.7166666666666667
+BlurPool,step 10,"BlurPool vs plain, single pass | version matched | OC-SORT",0.96875,1.0
+BlurPool,step 10,"BlurPool vs plain, average of 8 | reference matched | SORT and ByteTrack",0.109375,0.1574758589613255
+BlurPool,step 10,"BlurPool vs plain, average of 8 | reference matched | OC-SORT",0.53125,0.625
+BlurPool,step 10,"BlurPool vs plain, average of 8 | version matched | SORT and ByteTrack",0.078125,0.13157894736842105
+BlurPool,step 10,"BlurPool vs plain, average of 8 | version matched | OC-SORT",0.546875,0.625
+BlurPool,step 10,plain: average of 8 vs single | reference matched | SORT and ByteTrack,0.015625,0.03333333333333333
+BlurPool,step 10,plain: average of 8 vs single | reference matched | OC-SORT,0.046875,0.08823529411764706
+BlurPool,step 10,plain: average of 8 vs single | version matched | SORT and ByteTrack,0.015625,0.03333333333333333
+BlurPool,step 10,plain: average of 8 vs single | version matched | OC-SORT,0.09375,0.14285714285714285
+BlurPool,step 10,BlurPool: average of 8 vs single | reference matched | SORT and ByteTrack,0.140625,0.18
+BlurPool,step 10,BlurPool: average of 8 vs single | reference matched | OC-SORT,0.078125,0.13157894736842105
+BlurPool,step 10,BlurPool: average of 8 vs single | version matched | SORT and ByteTrack,0.171875,0.21153846153846154
+BlurPool,step 10,BlurPool: average of 8 vs single | version matched | OC-SORT,0.03125,0.0625
+BlurPool,step 10,"gain from averaging: BlurPool minus plain (points, above 0 = smaller gain) | reference matched | SORT and ByteTrack",0.015625,0.03333333333333333
+regression,step 5,"MAIN: all controls, 10 frames | occ",0.015625,0.03330592105263158
+regression,step 5,"MAIN: all controls, 10 frames | docc",0.140625,0.20340401785714285
+regression,step 5,"MAIN: all controls, 10 frames | crowd",0.609375,0.7051339285714285
+regression,step 5,"MAIN: all controls, 10 frames | logh",0.046875,0.09040178571428571
+regression,step 5,"MAIN: all controls, 10 frames | speed",0.09375,0.15497448979591838
+regression,step 5,"MAIN: all controls, 10 frames | score",0.015625,0.03330592105263158
+regression,step 5 secondary,no controls | score_sens,0.03125,0.06328125
+regression,step 5 secondary,no controls | box_sens,0.015625,0.03330592105263158
+regression,step 5 secondary,"scene controls, without average score | score_sens",0.125,0.19103773584905662
+regression,step 5 secondary,"scene controls, without average score | box_sens",0.015625,0.03330592105263158
+regression,step 5 secondary,"all controls, 5 frames | score_sens",0.015625,0.03330592105263158
+regression,step 5 secondary,"all controls, 5 frames | box_sens",0.015625,0.03330592105263158
+regression,step 5 secondary,"all controls, 20 frames | score_sens",0.921875,0.9573317307692307
+regression,step 5 secondary,"all controls, 20 frames | box_sens",0.015625,0.03330592105263158
+regression,step 5 secondary,"ordinary flicker and jitter, all controls | flicker",0.359375,0.46205357142857145
+regression,step 5 secondary,"ordinary flicker and jitter, all controls | jitter",0.015625,0.03330592105263158
+regression,step 5 secondary,"all four together, all controls | score_sens",0.34375,0.45645491803278687
+regression,step 5 secondary,"all four together, all controls | box_sens",0.6875,0.784330985915493
+regression,step 5 secondary,"all four together, all controls | flicker",0.78125,0.855152027027027
+regression,step 5 secondary,"all four together, all controls | jitter",0.015625,0.03330592105263158
+regression,step 5 secondary,"yolox-s, SORT only | score_sens",0.0625,0.11505681818181818
+regression,step 5 secondary,"yolox-s, SORT only | box_sens",0.015625,0.03330592105263158
+regression,step 5 secondary,"yolox-s, ByteTrack only | score_sens",0.765625,0.849529109589041
+regression,step 5 secondary,"yolox-s, ByteTrack only | box_sens",0.453125,0.5478078358208955
+regression,step 5 secondary,"yolox-m, SORT only | score_sens",0.53125,0.6328125
+regression,step 5 secondary,"yolox-m, SORT only | box_sens",0.078125,0.1346409574468085
+regression,step 5 secondary,"yolox-m, ByteTrack only | score_sens",0.3125,0.4290254237288136
+regression,step 5 secondary,"yolox-m, ByteTrack only | box_sens",0.09375,0.15497448979591838
+regression,step 5 checks,"A: seen score, misses not controlled | score_sens",0.34375,0.45645491803278687
+regression,step 5 checks,"A: seen score, misses not controlled | box_sens",0.375,0.474609375
+regression,step 5 checks,"A: seen score, misses not controlled | seen",0.015625,0.03330592105263158
+regression,step 5 checks,B: seen score and missed frames | score_sens,0.1875,0.26185344827586204
+regression,step 5 checks,B: seen score and missed frames | box_sens,0.140625,0.20340401785714285
+regression,step 5 checks,B: seen score and missed frames | seen,0.015625,0.03330592105263158
+regression,step 5 checks,B: seen score and missed frames | missed,0.015625,0.03330592105263158
+regression,step 5 checks,C: before the gap | score_sens,0.125,0.19103773584905662
+regression,step 5 checks,C: before the gap | box_sens,0.359375,0.46205357142857145
+regression,step 5 checks,C: before the gap | seen,0.015625,0.03330592105263158
+regression,step 5 checks,C: before the gap | missed,0.125,0.19103773584905662
+regression,step 5 checks,"main test again, nothing dropped | score_sens",0.15625,0.22203947368421054
+regression,step 5 checks,"main test again, nothing dropped | box_sens",0.03125,0.06328125
+regression,step 5 checks,"main test again, nothing dropped | score",0.015625,0.03330592105263158
+regression,step 5 checks,"C, yolox-s, SORT only | score_sens",0.046875,0.09040178571428571
+regression,step 5 checks,"C, yolox-s, SORT only | box_sens",0.546875,0.641983695652174
+regression,step 5 checks,"C, yolox-s, ByteTrack only | score_sens",0.125,0.19103773584905662
+regression,step 5 checks,"C, yolox-s, ByteTrack only | box_sens",0.765625,0.849529109589041
+regression,step 5 checks,"C, yolox-m, SORT only | score_sens",0.078125,0.1346409574468085
+regression,step 5 checks,"C, yolox-m, SORT only | box_sens",0.421875,0.5177556818181818
+regression,step 5 checks,"C, yolox-m, ByteTrack only | score_sens",0.390625,0.48677884615384615
+regression,step 5 checks,"C, yolox-m, ByteTrack only | box_sens",0.078125,0.1346409574468085
+regression,step 7,MAIN C: before the gap | box_sens,0.1331543342283288,0.19973150134249323
+regression,step 7,MAIN C: before the gap | occ,0.0106849465752671,0.03330592105263158
+regression,step 7,MAIN C: before the gap | docc,0.0008249958750206,0.003182126946508028
+regression,step 7,MAIN C: before the gap | crowd,1.4999925000375e-05,0.0002024989875050625
+regression,step 7,MAIN C: before the gap | logh,0.8106509467452663,0.8755030224848875
+regression,step 7,MAIN C: before the gap | speed,3.9999800001e-05,0.000289284267864375
+regression,step 7,MAIN C: before the gap | seen,4.999975000125e-06,8.0999595002025e-05
+regression,step 7,MAIN C: before the gap | missed,0.0547497262513687,0.10313320526420616
+regression,step 7,A: misses not controlled | score_sens,0.8719156404217979,0.9263408228413402
+regression,step 7,A: misses not controlled | box_sens,3.4999825000875e-05,0.000289284267864375
+regression,step 7,B: misses controlled | score_sens,0.9350303248483758,0.9587019786420056
+regression,step 7,B: misses controlled | box_sens,4.999975000125e-05,0.000289284267864375
+regression,step 7,"C, light instead of shift | light_sens",0.0001249993750031,0.0005955852573677118
+regression,step 7,"C, light and shift together | light_sens",0.8805955970220148,0.9263408228413402
+regression,step 7,"C, light and shift together | score_sens",4.999975000125e-06,8.0999595002025e-05
+regression,step 7,"C, OC-SORT and BoT-SORT | score_sens",4.999975000125e-05,0.000289284267864375
+regression,step 7,"C, OC-SORT and BoT-SORT | box_sens",0.0073949630251848,0.02722690931999858
+regression,step 7,"C, yolox-s, ByteTrack only | score_sens",3.4999825000875e-05,0.000289284267864375
+regression,step 7,"C, yolox-s, SORT only | score_sens",8.499957500212499e-05,0.0004589977050114749
+regression,step 7,"C, yolox-m, ByteTrack only | score_sens",4.999975000125e-05,0.000289284267864375
+regression,step 7,"C, yolox-m, SORT only | score_sens",4.999975000125e-06,8.0999595002025e-05
+regression,step 7,"C, yolox-s, BoT-SORT only | score_sens",0.0002699986500067,0.00121499392503015
+regression,step 7,"C, yolox-s, OC-SORT only | score_sens",0.0001249993750031,0.0005955852573677118
+regression,step 7,"C, yolox-m, BoT-SORT only | score_sens",2.4999875000625e-05,0.000289284267864375
+regression,step 7,"C, yolox-m, OC-SORT only | score_sens",4.4999775001125e-05,0.000289284267864375
+regression,step 7 extra,C + cubic score | score_sens,4.999975000125e-06,8.0999595002025e-05
+regression,step 7 extra,C + cubic score + score in the last frame | score_sens,0.0006799966000169,0.0027539862300684447
+regression,step 7 extra,outcome: person is lost | score_sens,4.999975000125e-06,8.0999595002025e-05
+regression,step 7 extra,"switch, only among people who were lost | score_sens",0.992725036374818,0.9967550162249188
+regression,step 7 extra,outcome: person is lost + last frame | score_sens,0.0003649981750091,0.0015560448513545842
+regression,step 7 extra,"switch, only among people who were lost + last frame | score_sens",0.9967550162249188,0.9967550162249188

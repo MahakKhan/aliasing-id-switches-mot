@@ -1,0 +1,10 @@
+test,videos,p,p Holm
+MOT17: average of 8 vs single,7,0.015625,0.09375
+MOT17: shift vs light,7,0.0625,0.1875
+MOT17 regression: score sensitivity,7,0.1875,0.375
+MOT17 regression: box sensitivity,7,0.015625,0.09375
+DanceTrack: shift vs light,25,0.0012999974000052,0.0090999818000364
+DanceTrack regression: score sensitivity,25,4.999975000125e-06,4.4999775001125e-05
+DanceTrack: BlurPool vs plain,25,0.000773998452003,0.006191987616024
+MOT17: BlurPool vs plain,7,0.703125,0.703125
+"MOT17: average of 8 vs single, OC-SORT and BoT-SORT",7,0.03125,0.125
