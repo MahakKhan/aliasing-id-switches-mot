@@ -6,7 +6,7 @@ Mahak Manzoor (624211), National University of Sciences & Technology (NUST)
 
 Object detectors downsample images without a low-pass filter, so their output can change when the image moves by a pixel. This project asks whether that aliasing causes ID switches in multi-object tracking.
 
-**Paper:** [paper/Paper_final.pdf](paper/Paper_final.pdf)
+**Paper:** [paper/Conference_paper.pdf](paper/Conference_paper.pdf) (8 pages), with [supplementary tables and figures](paper/Supplementary_tables.pdf). The long version is [paper/Paper_final.pdf](paper/Paper_final.pdf).
 
 ## Main results
 
