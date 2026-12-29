@@ -2,7 +2,7 @@
 
 **Shift sensitivity of detectors and ID switches in multi-object tracking**
 
-Mahak Manzoor (624211), National University of Sciences & Technology (NUST)
+Mahak Manzoor (PhD-AI, 624211), Abdul Basit (536780), Zeeshan Ali (537390), National University of Sciences & Technology (NUST)
 
 Object detectors downsample images without a low-pass filter, so their output can change when the image moves by a pixel. This project asks whether that aliasing causes ID switches in multi-object tracking.
 
