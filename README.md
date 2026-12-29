@@ -28,6 +28,7 @@ After correction for all nine main tests, the three DanceTrack results remain cl
 ## Folders
 
 - `paper/`: paper (PDF and Word), proposal, figures, and the numbers behind the charts
+- `presentation/`: slides, a 5-slide version (`presentation.pptx`) and a full 17-slide version with the tracking video (`presentation_full.pptx`)
 - `notebooks/`: notebooks in the order of the work. Steps 6, 9 and 10 were run on Kaggle and saved without outputs; `older_versions/` holds two that were not run
 - `code/`: Python files used by the notebooks and the paper
 - `results/`: result tables, one folder per step
